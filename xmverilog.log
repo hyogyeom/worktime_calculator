@@ -1,0 +1,58 @@
+xmverilog(64): 18.03-s018: (c) Copyright 1995-2019 Cadence Design Systems, Inc.
+TOOL:	xmverilog	18.03-s018: Started on Dec 02, 2025 at 15:16:00 KST
+ncverilog
+	+access+rw
+	-f vcode.f
+		./TOP.v
+		./TB.v
+		./clk_gen.v
+		./main.v
+xmverilog: *W,NCEXDEP: Executable (ncverilog) is deprecated. Use (xmverilog) instead.
+Recompiling... reason: file './TB.v' is newer than expected.
+	expected: Tue Dec  2 10:24:20 2025
+	actual:   Tue Dec  2 15:15:59 2025
+file: ./TB.v
+	module worklib.TB:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.TB:v <0x5ee00923>
+			streams:  13, words:  5875
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 4       4
+		Registers:              18      18
+		Scalar wires:            3       -
+		Vectored wires:         12       -
+		Always blocks:           3       3
+		Initial blocks:          2       2
+		Cont. assignments:       0       1
+		Pseudo assignments:     10      10
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.TB:v
+Loading snapshot worklib.TB:v .................... Done
+xcelium> source /ssd/cadence/XCELIUM1803/tools/xcelium/files/xmsimrc
+xcelium> run
+@@@
+2
+
+근무 시간     7:50
+배드민턴      0:00
+휴가          0:00
+
+목표 시간     8:00
+총 시간       7:50
+필요 시간     0:10
+
+
+출근 시간         0: 0
+퇴근 가능 시간    9:10
+
+Simulation complete via $finish(1) at time 510 NS + 0
+./TB.v:75         $finish();
+xcelium> exit
+TOOL:	xmverilog	18.03-s018: Exiting on Dec 02, 2025 at 15:16:02 KST  (total: 00:00:02)

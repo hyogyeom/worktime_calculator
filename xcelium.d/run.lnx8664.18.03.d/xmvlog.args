@@ -1,0 +1,20 @@
+//
+// File created by:  xmverilog
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx8664.18.03.d
+-RUNMODE
+./TOP.v
+./TB.v
+./clk_gen.v
+./main.v
+-CDSLIB
+./xcelium.d/run.lnx8664.18.03.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.18.03.d/hdlrun.var
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx8664.18.03.d/xllibs
+-ALLOWUNBOUND

@@ -76,7 +76,7 @@ module TB();
     end
 
     initial begin
-        $shm_open("waves.shm");
+		$shm_open("waves.shm");
         $shm_probe(TB, "AS");
     end 
 endmodule
